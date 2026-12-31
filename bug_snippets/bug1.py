@@ -1,3 +1,4 @@
+#!/usr/bin/python3
 def calculate_discount(price, discount_percent):
     if price < 0 or discount_percent < 0:
         return 0
